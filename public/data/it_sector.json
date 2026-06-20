@@ -1,0 +1,584 @@
+{
+  "meta": {
+    "source": "USAspending.gov API (contract award types A/B/C/D, place of performance)",
+    "bls_source": "BLS QCEW (statewide all-industry annual totals)",
+    "fiscal_years": [
+      2020,
+      2021,
+      2022,
+      2023,
+      2024
+    ],
+    "framing_year": 2024,
+    "per_capita_note": "cumulative total $ over all fiscal years / latest population",
+    "pulled_at": "2026-06-15T16:52:28+00:00"
+  },
+  "results": [
+    {
+      "markets": [
+        {
+          "key": "541512",
+          "name": "Computer Systems Design",
+          "category": "Core IT & Systems Design",
+          "codes": [
+            "541512"
+          ],
+          "by_year": {
+            "2020": 26543956630.68,
+            "2021": 26735105500.99,
+            "2022": 29881171138.109997,
+            "2023": 30520499817.609997,
+            "2024": 33357972608.94
+          },
+          "total": 147038705696.33,
+          "fy_total": 33357972608.94,
+          "cagr": 0.058786748530113675,
+          "top1_vendor": "ACCENTURE FEDERAL SERVICES LLC",
+          "top1_share": 0.07602007466456101,
+          "capture": "competitive",
+          "vendors": [
+            {
+              "name": "ACCENTURE FEDERAL SERVICES LLC",
+              "share": 0.07602007466456101
+            },
+            {
+              "name": "BOOZ ALLEN HAMILTON INC",
+              "share": 0.06656099984130764
+            },
+            {
+              "name": "GENERAL DYNAMICS INFORMATION TECHNOLOGY, INC.",
+              "share": 0.05773573018115144
+            },
+            {
+              "name": "SCIENCE APPLICATIONS INTERNATIONAL CORPORATION",
+              "share": 0.04912339351315484
+            },
+            {
+              "name": "LEIDOS, INC.",
+              "share": 0.04389953818828721
+            }
+          ]
+        },
+        {
+          "key": "541519",
+          "name": "Other Computer Related",
+          "category": "Core IT & Systems Design",
+          "codes": [
+            "541519"
+          ],
+          "by_year": {
+            "2020": 20657227836.59,
+            "2021": 22447566821.44,
+            "2022": 23423703452.73,
+            "2023": 25444412596.620003,
+            "2024": 25298728942.15
+          },
+          "total": 117271639649.53,
+          "fy_total": 25298728942.15,
+          "cagr": 0.05197801955839054,
+          "top1_vendor": "FCN, INC.",
+          "top1_share": 0.0389566203679102,
+          "capture": "competitive",
+          "vendors": [
+            {
+              "name": "FCN, INC.",
+              "share": 0.0389566203679102
+            },
+            {
+              "name": "FOUR POINTS TECHNOLOGY, L.L.C.",
+              "share": 0.03410489727341513
+            },
+            {
+              "name": "THUNDERCAT TECHNOLOGY, LLC",
+              "share": 0.03029848964794902
+            },
+            {
+              "name": "MINBURN TECHNOLOGY GROUP, LLC",
+              "share": 0.027627913511713363
+            },
+            {
+              "name": "V3GATE, LLC",
+              "share": 0.024962806626139138
+            }
+          ]
+        },
+        {
+          "key": "541511",
+          "name": "Custom Computer Programming",
+          "category": "Core IT & Systems Design",
+          "codes": [
+            "541511"
+          ],
+          "by_year": {
+            "2020": 7184465104.900001,
+            "2021": 8602933339.07,
+            "2022": 9150409267.539999,
+            "2023": 10501544626.47,
+            "2024": 10785104805.6
+          },
+          "total": 46224457143.58,
+          "fy_total": 10785104805.6,
+          "cagr": 0.10689769355419965,
+          "top1_vendor": "GENERAL DYNAMICS INFORMATION TECHNOLOGY, INC.",
+          "top1_share": 0.051208577891911806,
+          "capture": "competitive",
+          "vendors": [
+            {
+              "name": "GENERAL DYNAMICS INFORMATION TECHNOLOGY, INC.",
+              "share": 0.051208577891911806
+            },
+            {
+              "name": "BOOZ ALLEN HAMILTON INC",
+              "share": 0.04878487040819526
+            },
+            {
+              "name": "INTERNATIONAL BUSINESS MACHINES CORPORATION",
+              "share": 0.028135561887395
+            },
+            {
+              "name": "LOCKHEED MARTIN CORPORATION",
+              "share": 0.019878546328885013
+            },
+            {
+              "name": "ECS FEDERAL, LLC",
+              "share": 0.014117133181769735
+            }
+          ]
+        },
+        {
+          "key": "513210",
+          "name": "Software Publishers",
+          "category": "Information, Publishing & Data",
+          "codes": [
+            "513210",
+            "511210"
+          ],
+          "by_year": {
+            "2020": 3446210906.5299997,
+            "2021": 3809340613.61,
+            "2022": 4805676458.99,
+            "2023": 5738502563.910001,
+            "2024": 7048983501.349999
+          },
+          "total": 24848714044.39,
+          "fy_total": 7048983501.349999,
+          "cagr": 0.19590356460402236,
+          "top1_vendor": "DELL MARKETING L.P.",
+          "top1_share": 0.27530327180767844,
+          "capture": "dominated",
+          "vendors": [
+            {
+              "name": "DELL MARKETING L.P.",
+              "share": 0.27530327180767844
+            },
+            {
+              "name": "CARAHSOFT TECHNOLOGY CORP",
+              "share": 0.1855940888653588
+            },
+            {
+              "name": "DELL FEDERAL SYSTEMS L.P",
+              "share": 0.16214267937087773
+            },
+            {
+              "name": "PALANTIR TECHNOLOGIES INC.",
+              "share": 0.03594675223902452
+            },
+            {
+              "name": "MINBURN TECHNOLOGY GROUP, LLC",
+              "share": 0.03178516149982335
+            }
+          ]
+        },
+        {
+          "key": "334111",
+          "name": "Electronic Computer Manufacturing",
+          "category": "Telecom & Infrastructure",
+          "codes": [
+            "334111"
+          ],
+          "by_year": {
+            "2020": 4510141639.49,
+            "2021": 3781201013.76,
+            "2022": 3814122354.85,
+            "2023": 3669870320.36,
+            "2024": 3605235125.4700003
+          },
+          "total": 19380570453.93,
+          "fy_total": 3605235125.4700003,
+          "cagr": -0.05444705157748653,
+          "top1_vendor": "LEIDOS, INC.",
+          "top1_share": 0.07959325732259728,
+          "capture": "competitive",
+          "vendors": [
+            {
+              "name": "LEIDOS, INC.",
+              "share": 0.07959325732259728
+            },
+            {
+              "name": "IRON BOW TECHNOLOGIES, LLC",
+              "share": 0.061291527570256035
+            },
+            {
+              "name": "STERLING COMPUTERS CORPORATION",
+              "share": 0.058264197726248385
+            },
+            {
+              "name": "CDW GOVERNMENT LLC",
+              "share": 0.048966072438059345
+            },
+            {
+              "name": "DELL FEDERAL SYSTEMS L.P",
+              "share": 0.04619668119379247
+            }
+          ]
+        },
+        {
+          "key": "541513",
+          "name": "Computer Facilities Management",
+          "category": "Core IT & Systems Design",
+          "codes": [
+            "541513"
+          ],
+          "by_year": {
+            "2020": 2326406058.5099998,
+            "2021": 3050591607.25,
+            "2022": 3294160740.88,
+            "2023": 3339923142.4500003,
+            "2024": 3286908476.9500003
+          },
+          "total": 15297990026.04,
+          "fy_total": 3286908476.9500003,
+          "cagr": 0.09024856272146997,
+          "top1_vendor": "LEIDOS, INC.",
+          "top1_share": 0.18746497720915192,
+          "capture": "concentrated",
+          "vendors": [
+            {
+              "name": "LEIDOS, INC.",
+              "share": 0.18746497720915192
+            },
+            {
+              "name": "CGI FEDERAL INC.",
+              "share": 0.08982492751485614
+            },
+            {
+              "name": "GENERAL DYNAMICS INFORMATION TECHNOLOGY, INC.",
+              "share": 0.06848648116873754
+            },
+            {
+              "name": "DIGNARI, LLC",
+              "share": 0.035276044536412504
+            },
+            {
+              "name": "LEIDOS, INC.",
+              "share": 0.024734675431377008
+            }
+          ]
+        },
+        {
+          "key": "518210",
+          "name": "Data Processing & Hosting",
+          "category": "Information, Publishing & Data",
+          "codes": [
+            "518210"
+          ],
+          "by_year": {
+            "2020": 2478640888.0200005,
+            "2021": 2685199568.19,
+            "2022": 2524014875.91,
+            "2023": 3035139461.32,
+            "2024": 3046494489.59
+          },
+          "total": 13769489283.03,
+          "fy_total": 3046494489.59,
+          "cagr": 0.05292320445681575,
+          "top1_vendor": "AMAZON WEB SERVICES, INC.",
+          "top1_share": 0.07260878030006535,
+          "capture": "competitive",
+          "vendors": [
+            {
+              "name": "AMAZON WEB SERVICES, INC.",
+              "share": 0.07260878030006535
+            },
+            {
+              "name": "LEIDOS, INC.",
+              "share": 0.06533909774666588
+            },
+            {
+              "name": "GENERAL DYNAMICS INFORMATION TECHNOLOGY, INC.",
+              "share": 0.06370173813644997
+            },
+            {
+              "name": "ADVANTAGED SOLUTIONS, LLC",
+              "share": 0.06141612271065706
+            },
+            {
+              "name": "INTERNATIONAL BUSINESS MACHINES CORPORATION",
+              "share": 0.04889482450370257
+            }
+          ]
+        },
+        {
+          "key": "517919",
+          "name": "Other Telecommunications",
+          "category": "Telecom & Infrastructure",
+          "codes": [
+            "517919",
+            "517810"
+          ],
+          "by_year": {
+            "2020": 1054277448.78,
+            "2021": 973087686.18,
+            "2022": 1034090613.17,
+            "2023": 1060833838.3,
+            "2024": 1042734866.35
+          },
+          "total": 5165024452.78,
+          "fy_total": 1042734866.35,
+          "cagr": -0.0027483934414075373,
+          "top1_vendor": "PERATON INC.",
+          "top1_share": 0.2703972335239445,
+          "capture": "dominated",
+          "vendors": [
+            {
+              "name": "PERATON INC.",
+              "share": 0.2703972335239445
+            },
+            {
+              "name": "LOCKHEED MARTIN SERVICES, LLC",
+              "share": 0.13340983075299465
+            },
+            {
+              "name": "INDYNE, INC.",
+              "share": 0.08665850706258969
+            },
+            {
+              "name": "GENERAL DYNAMICS MISSION SYSTEMS, INC.",
+              "share": 0.05504625466387139
+            },
+            {
+              "name": "TECHNOLOGY SOLUTIONS PROVIDER, LLC",
+              "share": 0.047135191520010694
+            }
+          ]
+        },
+        {
+          "key": "517111",
+          "name": "Wired Telecom Carriers",
+          "category": "Telecom & Infrastructure",
+          "codes": [
+            "517111",
+            "517311"
+          ],
+          "by_year": {
+            "2020": 331417893.46,
+            "2021": 338575189.62,
+            "2022": 381856212.0,
+            "2023": 554961188.79,
+            "2024": 640285197.49
+          },
+          "total": 2247095681.36,
+          "fy_total": 640285197.49,
+          "cagr": 0.1789608327596819,
+          "top1_vendor": "VERIZON BUSINESS NETWORK SERVICES LLC",
+          "top1_share": 0.21817756511883407,
+          "capture": "concentrated",
+          "vendors": [
+            {
+              "name": "VERIZON BUSINESS NETWORK SERVICES LLC",
+              "share": 0.21817756511883407
+            },
+            {
+              "name": "AT&T ENTERPRISES, LLC",
+              "share": 0.13219016091859895
+            },
+            {
+              "name": "LUMEN TECHNOLOGIES GOVERNMENT SOLUTIONS, INC.",
+              "share": 0.08713026760371312
+            },
+            {
+              "name": "FULL SPECTRUM OPERATIONS LLC",
+              "share": 0.06473869978955336
+            },
+            {
+              "name": "COMCAST GOVERNMENT SERVICES LLC",
+              "share": 0.04293214048639524
+            }
+          ]
+        },
+        {
+          "key": "517112",
+          "name": "Wireless Telecom Carriers",
+          "category": "Telecom & Infrastructure",
+          "codes": [
+            "517112",
+            "517312"
+          ],
+          "by_year": {
+            "2020": 295560346.7,
+            "2021": 288437648.91999996,
+            "2022": 313540401.96999997,
+            "2023": 468437535.15999997,
+            "2024": 502539406.02
+          },
+          "total": 1868515338.77,
+          "fy_total": 502539406.02,
+          "cagr": 0.14190766644251607,
+          "top1_vendor": "CELLCO PARTNERSHIP",
+          "top1_share": 0.3518989843215639,
+          "capture": "dominated",
+          "vendors": [
+            {
+              "name": "CELLCO PARTNERSHIP",
+              "share": 0.3518989843215639
+            },
+            {
+              "name": "ATT MOBILITY LLC",
+              "share": 0.26149123735536506
+            },
+            {
+              "name": "AT&T MOBILITY NATIONAL ACCOUNTS LLC",
+              "share": 0.06795777384000976
+            },
+            {
+              "name": "T-MOBILE USA, INC.",
+              "share": 0.06470615209567442
+            },
+            {
+              "name": "AT&T ENTERPRISES, LLC",
+              "share": 0.044155045881351045
+            }
+          ]
+        },
+        {
+          "key": "423430",
+          "name": "IT Equipment & Software Wholesalers",
+          "category": "Telecom & Infrastructure",
+          "codes": [
+            "423430"
+          ],
+          "by_year": {
+            "2020": 157643593.51,
+            "2021": 120320774.91,
+            "2022": 122803068.66,
+            "2023": 97501403.52,
+            "2024": 112412126.38
+          },
+          "total": 610680966.98,
+          "fy_total": 112412126.38,
+          "cagr": -0.08106623537691382,
+          "top1_vendor": "FOUR POINTS TECHNOLOGY, L.L.C.",
+          "top1_share": 0.34062366190425947,
+          "capture": "dominated",
+          "vendors": [
+            {
+              "name": "FOUR POINTS TECHNOLOGY, L.L.C.",
+              "share": 0.34062366190425947
+            },
+            {
+              "name": "THUNDERCAT TECHNOLOGY, LLC",
+              "share": 0.21141261379277898
+            },
+            {
+              "name": "BOOZ ALLEN HAMILTON INC",
+              "share": 0.04708082126397368
+            },
+            {
+              "name": "MANTECH ADVANCED SYSTEMS INTERNATIONAL, INC.",
+              "share": 0.03900531153710216
+            },
+            {
+              "name": "DELL FEDERAL SYSTEMS L.P",
+              "share": 0.029274088445545868
+            }
+          ]
+        }
+      ],
+      "categories": [
+        {
+          "name": "Core IT & Systems Design",
+          "fy_total": 72728714833.64,
+          "market_keys": [
+            "541512",
+            "541519",
+            "541511",
+            "541513"
+          ]
+        },
+        {
+          "name": "Information, Publishing & Data",
+          "fy_total": 10095477990.939999,
+          "market_keys": [
+            "513210",
+            "518210"
+          ]
+        },
+        {
+          "name": "Telecom & Infrastructure",
+          "fy_total": 5903206721.71,
+          "market_keys": [
+            "334111",
+            "517919",
+            "517111",
+            "517112",
+            "423430"
+          ]
+        }
+      ],
+      "sector_total": 393722882736.72,
+      "sector_by_year": {
+        "2020": 68985948347.17,
+        "2021": 72832359763.94,
+        "2022": 78745548584.81,
+        "2023": 84431626494.51,
+        "2024": 88727399546.29
+      },
+      "sector_fy_total": 88727399546.29,
+      "sector_cagr": 0.06493788823294322,
+      "sector_share_of_federal": 0.1267965890855184,
+      "top_vendors": [
+        {
+          "name": "GENERAL DYNAMICS INFORMATION TECHNOLOGY, INC.",
+          "amount": 3311859689.71,
+          "share": 0.037326234135625365
+        },
+        {
+          "name": "ACCENTURE FEDERAL SERVICES LLC",
+          "amount": 3004441835.2,
+          "share": 0.03386148867839355
+        },
+        {
+          "name": "BOOZ ALLEN HAMILTON INC",
+          "amount": 2793464368.26,
+          "share": 0.031483672265212974
+        },
+        {
+          "name": "LEIDOS, INC.",
+          "amount": 2570477962.9,
+          "share": 0.028970509403456093
+        },
+        {
+          "name": "DELL MARKETING L.P.",
+          "amount": 1940862625.15,
+          "share": 0.02187444504262105
+        },
+        {
+          "name": "SCIENCE APPLICATIONS INTERNATIONAL CORPORATION",
+          "amount": 1885052061.76,
+          "share": 0.02124543344445195
+        },
+        {
+          "name": "CARAHSOFT TECHNOLOGY CORP",
+          "amount": 1725511670.41,
+          "share": 0.019447337341491486
+        },
+        {
+          "name": "DELL FEDERAL SYSTEMS L.P",
+          "amount": 1419680641.81,
+          "share": 0.016000476167109326
+        }
+      ],
+      "framing_year": 2024
+    }
+  ]
+}

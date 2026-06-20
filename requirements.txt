@@ -1,0 +1,9 @@
+# fed-spend-lens - Python analysis layer
+requests>=2.31
+pandas>=2.2
+plotly>=6.0
+truststore>=0.10   # inject OS trust store for HTTPS behind a corporate proxy
+
+# dev
+pytest>=8.0
+ruff>=0.6

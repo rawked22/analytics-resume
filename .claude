@@ -1,0 +1,40 @@
+# fed-spend-lens - Agent Rules
+
+## PRIME DIRECTIVE
+Before ANY code generation, read:
+1. .context/constitution.md
+2. .context/active_context.md
+This project follows the Agentic Engineering System in
+30_Engineers/Prodct_Dev (sequential gating: PM -> Architect -> Adversarial ->
+QA -> Dev -> Review). Honor the gates.
+
+## ARCHITECTURE RULES
+- Pure analysis/metric logic in domain modules: ZERO network/file/framework I/O.
+- All external I/O (USAspending API, disk, OpenAI) through adapters only.
+- The JSON artifact in public/data/ is the contract between Python and dashboard.
+- Composition/wiring only at entry points (script main, app root).
+
+## CODE RULES
+- Python: type hints on public functions; ruff clean; no bare network in domain.
+- TS: no implicit any; explicit return types.
+- No hardcoded secrets (there are none; keep it that way).
+- No print/console in domain; surface counts of dropped/bad rows.
+- Every number shown to a user traces to a tested transform (Law 2).
+
+## DATA & HONESTY RULES (Law 5)
+- Cite source + fiscal year on every figure/artifact.
+- No causation language on correlational data.
+- Accountability = procurement-internal signals only (Tier A).
+
+## PROCESS RULES
+- No transform without a test. No slice starts until previous slice complete.
+- No dependency without explicit approval (see constitution table).
+- STOP after 3 failed attempts; report the blocker.
+
+## RESPONSE FORMAT
+After any task, report: (1) files changed, (2) tests covering it, (3) next action.
+
+## SLASH-STYLE COMMANDS
+/status   - summarize active_context.md
+/spec     - create next slice spec from docs/specs/_TEMPLATE.md
+/verify   - run: ruff check analysis && pytest -q

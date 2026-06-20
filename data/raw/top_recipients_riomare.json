@@ -1,0 +1,218 @@
+{
+  "category": "recipient",
+  "spending_level": "transactions",
+  "limit": 25,
+  "page_metadata": {
+    "page": 1,
+    "next": 2,
+    "previous": null,
+    "hasNext": true,
+    "hasPrevious": false
+  },
+  "results": [
+    {
+      "amount": 5285507552.6,
+      "recipient_id": "ffca72e5-fba2-798a-6969-2a6c45e9f985-C",
+      "name": "BOOZ ALLEN HAMILTON INC",
+      "code": "006928857",
+      "uei": "JCBMLGPE6Z71",
+      "total_outlays": null
+    },
+    {
+      "amount": 4705961754.0,
+      "recipient_id": "d5ab5f51-db3a-a26f-96a1-1b24c3e2802c-C",
+      "name": "ELECTRIC BOAT CORPORATION",
+      "code": "963737366",
+      "uei": "E7BEKJ4V9528",
+      "total_outlays": null
+    },
+    {
+      "amount": 3356397346.46,
+      "recipient_id": "455555be-773d-eab1-1e6b-7b94400b757e-C",
+      "name": "GENERAL DYNAMICS INFORMATION TECHNOLOGY, INC.",
+      "code": "067641597",
+      "uei": "SMNWM6HN79X5",
+      "total_outlays": null
+    },
+    {
+      "amount": 2902220207.56,
+      "recipient_id": "20af0683-f17d-1f8f-38ee-2f11bd124559-C",
+      "name": "SCIENCE APPLICATIONS INTERNATIONAL CORPORATION",
+      "code": "078883327",
+      "uei": "MMLKPW9JLX64",
+      "total_outlays": null
+    },
+    {
+      "amount": 2775454975.17,
+      "recipient_id": "92663aec-4451-0476-502b-d8c6919e98e0-C",
+      "name": "DELOITTE CONSULTING LLP",
+      "code": "019121586",
+      "uei": "CKV2L9GZKJK3",
+      "total_outlays": null
+    },
+    {
+      "amount": 2731205241.9,
+      "recipient_id": "d41a6b8a-9d6a-0d28-7e24-989e31731aad-C",
+      "name": "ACCENTURE FEDERAL SERVICES LLC",
+      "code": "139727148",
+      "uei": "C47BNA8GM833",
+      "total_outlays": null
+    },
+    {
+      "amount": 2015287530.52,
+      "recipient_id": "28eee911-76af-7147-f760-4ec5f90bec2d-C",
+      "name": "CACI, INC. - FEDERAL",
+      "code": "114896066",
+      "uei": "N3PBJAVNKF61",
+      "total_outlays": null
+    },
+    {
+      "amount": 1638547361.04,
+      "recipient_id": "8470bfbc-50af-251d-d192-3059c5b82618-C",
+      "name": "CLARK CONSTRUCTION GROUP LLC",
+      "code": "066767021",
+      "uei": "QQBXQR679KM9",
+      "total_outlays": null
+    },
+    {
+      "amount": 1625041652.13,
+      "recipient_id": "5ddb264f-234b-872c-2571-4731fde123c6-C",
+      "name": "LEIDOS, INC.",
+      "code": "833063105",
+      "uei": "UE9QJD4KK1L6",
+      "total_outlays": null
+    },
+    {
+      "amount": 1485942443.42,
+      "recipient_id": "129fccb1-783c-9fd1-7b6d-6ddea65ace79-C",
+      "name": "PERATON INC.",
+      "code": "602938771",
+      "uei": "ZBPQEJVECCT4",
+      "total_outlays": null
+    },
+    {
+      "amount": 1218019830.09,
+      "recipient_id": "71710641-1c0a-d4c7-a593-1c039ee88fa2-C",
+      "name": "CHEMONICS INTERNATIONAL, INC.",
+      "code": "867714768",
+      "uei": "DSUSFJFR9A33",
+      "total_outlays": null
+    },
+    {
+      "amount": 1112640336.35,
+      "recipient_id": "2e141abe-fe8f-7ddc-e6a3-8bb2165836be-C",
+      "name": "BAE SYSTEMS TECHNOLOGY SOLUTIONS & SERVICES INC.",
+      "code": "103933453",
+      "uei": "LX3BSV6NNW58",
+      "total_outlays": null
+    },
+    {
+      "amount": 1014832524.42,
+      "recipient_id": "f9896eaa-17af-6d01-f48f-cda50097f023-C",
+      "name": "BL HARBERT INTERNATIONAL LLC",
+      "code": "119778806",
+      "uei": "XXNJCWMAKNH8",
+      "total_outlays": null
+    },
+    {
+      "amount": 1011685076.49,
+      "recipient_id": "e77c753b-6638-3d5b-442e-c1225ca669d6-C",
+      "name": "LEIDOS, INC.",
+      "code": "054781240",
+      "uei": "MDSWM6MB1BH7",
+      "total_outlays": null
+    },
+    {
+      "amount": 979148073.93,
+      "recipient_id": "1ee271cd-2103-5e4c-ba2d-a3386ac33049-C",
+      "name": "CADDELL CONSTRUCTION CO. (DE), LLC",
+      "code": "078598907",
+      "uei": "ELJMJND6DDF3",
+      "total_outlays": null
+    },
+    {
+      "amount": 889893043.09,
+      "recipient_id": "9232b26d-789d-bdd2-5a6d-28714f1dfa2c-C",
+      "name": "ORACLE HEALTH GOVERNMENT SERVICES, INC.",
+      "code": "080898173",
+      "uei": "DT2KS3HH5FP5",
+      "total_outlays": null
+    },
+    {
+      "amount": 865328133.33,
+      "recipient_id": "333909ba-42cf-a1ce-3959-1ede2882d7f6-C",
+      "name": "PERATON ENTERPRISE SOLUTIONS LLC",
+      "code": "077817617",
+      "uei": "MBSRAWAQ9559",
+      "total_outlays": null
+    },
+    {
+      "amount": 856428688.81,
+      "recipient_id": "89bcff2a-2813-19f6-92a5-47dd33313207-C",
+      "name": "SERCO INC",
+      "code": "928859149",
+      "uei": "DKJ1R5ABCN48",
+      "total_outlays": null
+    },
+    {
+      "amount": 846485465.82,
+      "recipient_id": "fe5366b4-84c8-12ff-126f-f123de29819c-C",
+      "name": "AMENTUM SERVICES, INC.",
+      "code": "961530545",
+      "uei": "QEMLRQA7PLG4",
+      "total_outlays": null
+    },
+    {
+      "amount": 846338447.57,
+      "recipient_id": "6ffc4386-853e-ef89-67e8-22c28ddcf15c-C",
+      "name": "INTERNATIONAL BUSINESS MACHINES CORPORATION",
+      "code": "835130485",
+      "uei": "VV9KH3L99VE3",
+      "total_outlays": null
+    },
+    {
+      "amount": 826716158.22,
+      "recipient_id": "30b32b62-ffbf-d7e6-5b9d-95a295b95a6d-C",
+      "name": "BOOZ ALLEN HAMILTON INC",
+      "code": "085631448",
+      "uei": "KHK6E1JW9C15",
+      "total_outlays": null
+    },
+    {
+      "amount": 822427880.82,
+      "recipient_id": "af71a671-8628-cf92-9d09-39fda820ddac-C",
+      "name": "HII MISSION TECHNOLOGIES CORP",
+      "code": "119162050",
+      "uei": "G5H7HWC4L2R5",
+      "total_outlays": null
+    },
+    {
+      "amount": 717417951.2,
+      "recipient_id": "ac0b9590-0ad8-0854-a7ed-8474dc0b203b-C",
+      "name": "RAYTHEON COMPANY",
+      "code": "621874028",
+      "uei": "QF4VA87ST9F7",
+      "total_outlays": null
+    },
+    {
+      "amount": 652938351.98,
+      "recipient_id": "cb0d434a-9ad7-93b5-09dc-6067d8c45d71-C",
+      "name": "PARSONS GOVERNMENT SERVICES INC.",
+      "code": "006908511",
+      "uei": "NMBCAG1JBKL7",
+      "total_outlays": null
+    },
+    {
+      "amount": 623514315.18,
+      "recipient_id": "a0cb5664-8703-c7dc-a188-4a96f90a16c9-C",
+      "name": "GUIDEHOUSE INC.",
+      "code": "022582428",
+      "uei": "N9NJK877QJK9",
+      "total_outlays": null
+    }
+  ],
+  "messages": [
+    "For searches, time period start and end dates are currently limited to an earliest date of 2007-10-01.  For data going back to 2000-10-01, use either the Custom Award Download feature on the website or one of our download or bulk_download API endpoints as listed on https://api.usaspending.gov/docs/endpoints. ",
+    "'subawards' will be deprecated in the future. Set \u2018spending_level\u2019 to \u2018subawards\u2019 instead. See documentation for more information. "
+  ]
+}

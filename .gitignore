@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Node / dashboard (added at dashboard slice)
+node_modules/
+dist/
+.vite/
+
+# Env / secrets (none today; guard anyway)
+.env
+.env.local
+*.local
+
+# Data: keep small samples, ignore bulk pulls
+data/raw/_bulk/
+*.parquet
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

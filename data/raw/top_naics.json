@@ -1,0 +1,218 @@
+{
+  "category": "naics",
+  "spending_level": "transactions",
+  "limit": 25,
+  "page_metadata": {
+    "page": 1,
+    "next": 2,
+    "previous": null,
+    "hasNext": true,
+    "hasPrevious": false
+  },
+  "results": [
+    {
+      "id": null,
+      "code": "541330",
+      "name": "Engineering Services",
+      "amount": 52529758296.53,
+      "total_outlays": null,
+      "year_retired": null
+    },
+    {
+      "id": null,
+      "code": "336411",
+      "name": "Aircraft Manufacturing",
+      "amount": 44215827911.16,
+      "total_outlays": null,
+      "year_retired": null
+    },
+    {
+      "id": null,
+      "code": "524114",
+      "name": "Direct Health and Medical Insurance Carriers",
+      "amount": 43850444647.97,
+      "total_outlays": null,
+      "year_retired": null
+    },
+    {
+      "id": null,
+      "code": "541715",
+      "name": "Research and Development in the Physical, Engineering, and Life Sciences (except Nanotechnology and Biotechnology)",
+      "amount": 43147562028.17,
+      "total_outlays": null,
+      "year_retired": null
+    },
+    {
+      "id": null,
+      "code": "561210",
+      "name": "Facilities Support Services",
+      "amount": 37500006727.54,
+      "total_outlays": null,
+      "year_retired": null
+    },
+    {
+      "id": null,
+      "code": "541512",
+      "name": "Computer Systems Design Services",
+      "amount": 33357972608.94,
+      "total_outlays": null,
+      "year_retired": null
+    },
+    {
+      "id": null,
+      "code": "236220",
+      "name": "Commercial and Institutional Building Construction",
+      "amount": 30847916111.0,
+      "total_outlays": null,
+      "year_retired": null
+    },
+    {
+      "id": null,
+      "code": "336414",
+      "name": "Guided Missile and Space Vehicle Manufacturing",
+      "amount": 27802619634.8,
+      "total_outlays": null,
+      "year_retired": null
+    },
+    {
+      "id": null,
+      "code": "541519",
+      "name": "Other Computer Related Services",
+      "amount": 25268044731.81,
+      "total_outlays": null,
+      "year_retired": null
+    },
+    {
+      "id": null,
+      "code": "336611",
+      "name": "Ship Building and Repairing",
+      "amount": 24190852699.38,
+      "total_outlays": null,
+      "year_retired": null
+    },
+    {
+      "id": null,
+      "code": "334511",
+      "name": "Search, Detection, Navigation, Guidance, Aeronautical, and Nautical System and Instrument Manufacturing",
+      "amount": 17073994581.0,
+      "total_outlays": null,
+      "year_retired": null
+    },
+    {
+      "id": null,
+      "code": "336413",
+      "name": "Other Aircraft Parts and Auxiliary Equipment Manufacturing",
+      "amount": 16846554510.87,
+      "total_outlays": null,
+      "year_retired": null
+    },
+    {
+      "id": null,
+      "code": "541611",
+      "name": "Administrative Management and General Management Consulting Services",
+      "amount": 14951684016.61,
+      "total_outlays": null,
+      "year_retired": null
+    },
+    {
+      "id": null,
+      "code": "541990",
+      "name": "All Other Professional, Scientific, and Technical Services",
+      "amount": 14185307477.6,
+      "total_outlays": null,
+      "year_retired": null
+    },
+    {
+      "id": null,
+      "code": "324110",
+      "name": "Petroleum Refineries",
+      "amount": 11720576938.6,
+      "total_outlays": null,
+      "year_retired": null
+    },
+    {
+      "id": null,
+      "code": "541511",
+      "name": "Custom Computer Programming Services",
+      "amount": 10785104805.59,
+      "total_outlays": null,
+      "year_retired": null
+    },
+    {
+      "id": null,
+      "code": "237990",
+      "name": "Other Heavy and Civil Engineering Construction",
+      "amount": 10238496799.39,
+      "total_outlays": null,
+      "year_retired": null
+    },
+    {
+      "id": null,
+      "code": "325412",
+      "name": "Pharmaceutical Preparation Manufacturing",
+      "amount": 10077399913.75,
+      "total_outlays": null,
+      "year_retired": null
+    },
+    {
+      "id": null,
+      "code": "541710",
+      "name": "Research and Development in the Physical, Engineering, and Life Sciences",
+      "amount": 9733637120.56,
+      "total_outlays": null,
+      "year_retired": 2007
+    },
+    {
+      "id": null,
+      "code": "541712",
+      "name": "Research and Development in the Physical, Engineering, and Life Sciences (except Biotechnology)",
+      "amount": 9340884573.33,
+      "total_outlays": null,
+      "year_retired": 2017
+    },
+    {
+      "id": null,
+      "code": "332993",
+      "name": "Ammunition (except Small Arms) Manufacturing",
+      "amount": 9062903803.68,
+      "total_outlays": null,
+      "year_retired": null
+    },
+    {
+      "id": null,
+      "code": "336412",
+      "name": "Aircraft Engine and Engine Parts Manufacturing",
+      "amount": 8369312033.69,
+      "total_outlays": null,
+      "year_retired": null
+    },
+    {
+      "id": null,
+      "code": "562910",
+      "name": "Remediation Services",
+      "amount": 7382153679.7,
+      "total_outlays": null,
+      "year_retired": null
+    },
+    {
+      "id": null,
+      "code": "488190",
+      "name": "Other Support Activities for Air Transportation",
+      "amount": 7118909379.28,
+      "total_outlays": null,
+      "year_retired": null
+    },
+    {
+      "id": null,
+      "code": "336992",
+      "name": "Military Armored Vehicle, Tank, and Tank Component Manufacturing",
+      "amount": 6838918406.1,
+      "total_outlays": null,
+      "year_retired": null
+    }
+  ],
+  "messages": [
+    "For searches, time period start and end dates are currently limited to an earliest date of 2007-10-01.  For data going back to 2000-10-01, use either the Custom Award Download feature on the website or one of our download or bulk_download API endpoints as listed on https://api.usaspending.gov/docs/endpoints. ",
+    "'subawards' will be deprecated in the future. Set \u2018spending_level\u2019 to \u2018subawards\u2019 instead. See documentation for more information. "
+  ]
+}

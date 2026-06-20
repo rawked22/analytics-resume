@@ -1,0 +1,668 @@
+{
+  "meta": {
+    "source": "USAspending.gov API (contract award types A/B/C/D, place of performance)",
+    "bls_source": "BLS QCEW (statewide all-industry annual totals)",
+    "fiscal_years": [
+      2020,
+      2021,
+      2022,
+      2023,
+      2024
+    ],
+    "framing_year": 2024,
+    "per_capita_note": "cumulative total $ over all fiscal years / latest population",
+    "pulled_at": "2026-06-15T16:52:28+00:00"
+  },
+  "results": [
+    {
+      "captured_markets": [
+        {
+          "code": "325412",
+          "name": "Pharmaceutical Preparation Manufacturing",
+          "total": 10077399913.75,
+          "top1_vendor": "MCKESSON CORPORATION",
+          "top1_share": 0.8933154039592011,
+          "top3_share": 0.9600481441358041,
+          "capture": "monopolized",
+          "vendors": [
+            {
+              "name": "MCKESSON CORPORATION",
+              "share": 0.8933154039592011
+            },
+            {
+              "name": "GENENTECH USA, INC",
+              "share": 0.044611871806991284
+            },
+            {
+              "name": "BAVARIAN NORDIC A/S",
+              "share": 0.022120868369611694
+            },
+            {
+              "name": "MERCK SHARP & DOHME LLC",
+              "share": 0.015263294961642805
+            },
+            {
+              "name": "EMERGENT BIOSOLUTIONS CANADA INC",
+              "share": 0.012203126307630902
+            }
+          ]
+        },
+        {
+          "code": "524114",
+          "name": "Direct Health and Medical Insurance Carriers",
+          "total": 43850444647.97,
+          "top1_vendor": "OPTUM PUBLIC SECTOR SOLUTIONS, INC.",
+          "top1_share": 0.45940871770344976,
+          "top3_share": 0.8274883380020595,
+          "capture": "dominated",
+          "vendors": [
+            {
+              "name": "OPTUM PUBLIC SECTOR SOLUTIONS, INC.",
+              "share": 0.45940871770344976
+            },
+            {
+              "name": "TRIWEST HEALTHCARE ALLIANCE CORP",
+              "share": 0.184975276344102
+            },
+            {
+              "name": "HUMANA GOVERNMENT BUSINESS INC",
+              "share": 0.1831043439545077
+            },
+            {
+              "name": "HEALTH NET FEDERAL SERVICES, LLC",
+              "share": 0.08086558354806003
+            },
+            {
+              "name": "EXPRESS SCRIPTS INC",
+              "share": 0.01196918620309355
+            }
+          ]
+        },
+        {
+          "code": "541710",
+          "name": "Research and Development in the Physical, Engineering, and Life Sciences",
+          "total": 9733637120.56,
+          "top1_vendor": "LAWRENCE LIVERMORE NATIONAL SECURITY, LLC",
+          "top1_share": 0.32531665340918553,
+          "top3_share": 0.6302071805063434,
+          "capture": "dominated",
+          "vendors": [
+            {
+              "name": "LAWRENCE LIVERMORE NATIONAL SECURITY, LLC",
+              "share": 0.32531665340918553
+            },
+            {
+              "name": "BATTELLE MEMORIAL INSTITUTE",
+              "share": 0.16636561936848077
+            },
+            {
+              "name": "THE REGENTS OF THE UNIVERSITY OF CALIFORNIA",
+              "share": 0.1385249077286771
+            },
+            {
+              "name": "UCHICAGO ARGONNE, LLC",
+              "share": 0.11969303217387375
+            },
+            {
+              "name": "FERMI RESEARCH ALLIANCE, LLC",
+              "share": 0.07871308164567375
+            }
+          ]
+        },
+        {
+          "code": "336411",
+          "name": "Aircraft Manufacturing",
+          "total": 44215827911.16,
+          "top1_vendor": "LOCKHEED MARTIN CORPORATION",
+          "top1_share": 0.27946974086899584,
+          "top3_share": 0.5270113135529133,
+          "capture": "dominated",
+          "vendors": [
+            {
+              "name": "LOCKHEED MARTIN CORPORATION",
+              "share": 0.27946974086899584
+            },
+            {
+              "name": "THE BOEING COMPANY",
+              "share": 0.13688070769568042
+            },
+            {
+              "name": "THE BOEING COMPANY",
+              "share": 0.11066086498823703
+            },
+            {
+              "name": "SIKORSKY AIRCRAFT CORPORATION",
+              "share": 0.08422156091710514
+            },
+            {
+              "name": "THE BOEING COMPANY",
+              "share": 0.040020187858189456
+            }
+          ]
+        },
+        {
+          "code": "336414",
+          "name": "Guided Missile and Space Vehicle Manufacturing",
+          "total": 27802619634.8,
+          "top1_vendor": "LOCKHEED MARTIN CORPORATION",
+          "top1_share": 0.24071228612944132,
+          "top3_share": 0.5745065794648059,
+          "capture": "concentrated",
+          "vendors": [
+            {
+              "name": "LOCKHEED MARTIN CORPORATION",
+              "share": 0.24071228612944132
+            },
+            {
+              "name": "RAYTHEON COMPANY",
+              "share": 0.20840869260813746
+            },
+            {
+              "name": "NORTHROP GRUMMAN SYSTEMS CORP",
+              "share": 0.12538560072722718
+            },
+            {
+              "name": "LOCKHEED MARTIN CORPORATION",
+              "share": 0.12001460819733302
+            },
+            {
+              "name": "LOCKHEED MARTIN CORPORATION",
+              "share": 0.05092748253936919
+            }
+          ]
+        },
+        {
+          "code": "324110",
+          "name": "Petroleum Refineries",
+          "total": 11720576938.6,
+          "top1_vendor": "OKINAWA IDEMITSU K.K.",
+          "top1_share": 0.18871261182251986,
+          "top3_share": 0.3619816509285911,
+          "capture": "concentrated",
+          "vendors": [
+            {
+              "name": "OKINAWA IDEMITSU K.K.",
+              "share": 0.18871261182251986
+            },
+            {
+              "name": "VALERO MARKETING AND SUPPLY CO",
+              "share": 0.0907904831062955
+            },
+            {
+              "name": "BP PRODUCTS NORTH AMERICA INC.",
+              "share": 0.08247855599977572
+            },
+            {
+              "name": "S-OIL CORPORATION",
+              "share": 0.054199059755148764
+            },
+            {
+              "name": "PETROMAX REFINING COMPANY LLC",
+              "share": 0.04275939128469755
+            }
+          ]
+        },
+        {
+          "code": "336611",
+          "name": "Ship Building and Repairing",
+          "total": 24190852699.38,
+          "top1_vendor": "HUNTINGTON INGALLS INCORPORATED",
+          "top1_share": 0.15996596603306912,
+          "top3_share": 0.46049375392978625,
+          "capture": "concentrated",
+          "vendors": [
+            {
+              "name": "HUNTINGTON INGALLS INCORPORATED",
+              "share": 0.15996596603306912
+            },
+            {
+              "name": "ELECTRIC BOAT CORPORATION",
+              "share": 0.1562473738690027
+            },
+            {
+              "name": "HUNTINGTON INGALLS INC",
+              "share": 0.14428041402771444
+            },
+            {
+              "name": "BATH IRON WORKS CORPORATION",
+              "share": 0.0860524782598239
+            },
+            {
+              "name": "NATIONAL STEEL AND SHIPBUILDING COMPANY",
+              "share": 0.05806307535475999
+            }
+          ]
+        },
+        {
+          "code": "541712",
+          "name": "Research and Development in the Physical, Engineering, and Life Sciences (except Biotechnology)",
+          "total": 9340884573.33,
+          "top1_vendor": "MASSACHUSETTS INSTITUTE OF TECHNOLOGY",
+          "top1_share": 0.15639950642802875,
+          "top3_share": 0.31964551197805674,
+          "capture": "concentrated",
+          "vendors": [
+            {
+              "name": "MASSACHUSETTS INSTITUTE OF TECHNOLOGY",
+              "share": 0.15639950642802875
+            },
+            {
+              "name": "BROOKHAVEN SCIENCE ASSOCIATES LLC",
+              "share": 0.08534005625934178
+            },
+            {
+              "name": "SCIENCE APPLICATIONS INTERNATIONAL CORPORATION",
+              "share": 0.0779059492906862
+            },
+            {
+              "name": "TORCH TECHNOLOGIES INC",
+              "share": 0.047227655953437385
+            },
+            {
+              "name": "ODYSSEY SYSTEMS CONSULTING GROUP, LTD.",
+              "share": 0.041731074722084434
+            }
+          ]
+        },
+        {
+          "code": "561210",
+          "name": "Facilities Support Services",
+          "total": 37500006727.54,
+          "top1_vendor": "TRIAD NATIONAL SECURITY, LLC",
+          "top1_share": 0.13767867522723215,
+          "top3_share": 0.3686336195784688,
+          "capture": "concentrated",
+          "vendors": [
+            {
+              "name": "TRIAD NATIONAL SECURITY, LLC",
+              "share": 0.13767867522723215
+            },
+            {
+              "name": "NATIONAL TECHNOLOGY & ENGINEERING SOLUTIONS OF SANDIA, LLC",
+              "share": 0.13364799956553966
+            },
+            {
+              "name": "CONSOLIDATED NUCLEAR SECURITY, LLC",
+              "share": 0.09730694478569697
+            },
+            {
+              "name": "UT-BATTELLE LLC",
+              "share": 0.06790090644383828
+            },
+            {
+              "name": "SAVANNAH RIVER NUCLEAR SOLUTIONS LLC",
+              "share": 0.05605924904397759
+            }
+          ]
+        },
+        {
+          "code": "541990",
+          "name": "All Other Professional, Scientific, and Technical Services",
+          "total": 14185307477.6,
+          "top1_vendor": "BATTELLE ENERGY ALLIANCE, LLC",
+          "top1_share": 0.13109909716913926,
+          "top3_share": 0.23606743877761627,
+          "capture": "concentrated",
+          "vendors": [
+            {
+              "name": "BATTELLE ENERGY ALLIANCE, LLC",
+              "share": 0.13109909716913926
+            },
+            {
+              "name": "DOMESTIC AWARDEES (UNDISCLOSED)",
+              "share": 0.0653863382161193
+            },
+            {
+              "name": "SIERRA NEVADA COMPANY, LLC",
+              "share": 0.039582003392357686
+            },
+            {
+              "name": "THE MITRE CORPORATION",
+              "share": 0.03219951789915511
+            },
+            {
+              "name": "OAK RIDGE ASSOCIATED UNIVERSITIES, INCORPORATED",
+              "share": 0.028461518865737525
+            }
+          ]
+        },
+        {
+          "code": "334511",
+          "name": "Search, Detection, Navigation, Guidance, Aeronautical, and Nautical System and Instrument Manufacturing",
+          "total": 17073994581.0,
+          "top1_vendor": "RAYTHEON COMPANY",
+          "top1_share": 0.11136480659751007,
+          "top3_share": 0.28290375131459694,
+          "capture": "concentrated",
+          "vendors": [
+            {
+              "name": "RAYTHEON COMPANY",
+              "share": 0.11136480659751007
+            },
+            {
+              "name": "LOCKHEED MARTIN CORPORATION",
+              "share": 0.09041708584222725
+            },
+            {
+              "name": "LOCKHEED MARTIN CORPORATION",
+              "share": 0.08112185887485962
+            },
+            {
+              "name": "RAYTHEON COMPANY",
+              "share": 0.06051926096543722
+            },
+            {
+              "name": "LOCKHEED MARTIN CORPORATION",
+              "share": 0.03846698843520033
+            }
+          ]
+        },
+        {
+          "code": "541330",
+          "name": "Engineering Services",
+          "total": 52529758296.53,
+          "top1_vendor": "ELECTRIC BOAT CORPORATION",
+          "top1_share": 0.08958658685301557,
+          "top3_share": 0.15168980709504548,
+          "capture": "competitive",
+          "vendors": [
+            {
+              "name": "ELECTRIC BOAT CORPORATION",
+              "share": 0.08958658685301557
+            },
+            {
+              "name": "BOOZ ALLEN HAMILTON INC",
+              "share": 0.040511956114227476
+            },
+            {
+              "name": "SCIENCE APPLICATIONS INTERNATIONAL CORPORATION",
+              "share": 0.021591264127802427
+            },
+            {
+              "name": "BAE SYSTEMS TECHNOLOGY SOLUTIONS & SERVICES INC.",
+              "share": 0.017142141934422022
+            },
+            {
+              "name": "AMENTUM SERVICES, INC.",
+              "share": 0.015690435039455452
+            }
+          ]
+        },
+        {
+          "code": "541715",
+          "name": "Research and Development in the Physical, Engineering, and Life Sciences (except Nanotechnology and Biotechnology)",
+          "total": 43147562028.17,
+          "top1_vendor": "FLUOR MARINE PROPULSION, LLC",
+          "top1_share": 0.08036969117944569,
+          "top3_share": 0.16894328875779513,
+          "capture": "competitive",
+          "vendors": [
+            {
+              "name": "FLUOR MARINE PROPULSION, LLC",
+              "share": 0.08036969117944569
+            },
+            {
+              "name": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
+              "share": 0.05054316707873782
+            },
+            {
+              "name": "THE JOHNS HOPKINS UNIVERSITY APPLIED PHYSICS LABORATORY LLC",
+              "share": 0.03803043049961161
+            },
+            {
+              "name": "THE AEROSPACE CORPORATION",
+              "share": 0.031063345865635365
+            },
+            {
+              "name": "LOCKHEED MARTIN CORPORATION",
+              "share": 0.027049693930285335
+            }
+          ]
+        },
+        {
+          "code": "237990",
+          "name": "Other Heavy and Civil Engineering Construction",
+          "total": 10238496799.39,
+          "top1_vendor": "DRAGADOS/HAWAIIAN DREDGING/ORION JV",
+          "top1_share": 0.07722711619611079,
+          "top3_share": 0.2145190707390617,
+          "capture": "competitive",
+          "vendors": [
+            {
+              "name": "DRAGADOS/HAWAIIAN DREDGING/ORION JV",
+              "share": 0.07722711619611079
+            },
+            {
+              "name": "TRUMBULL CORPORATION AND BRAYMAN CONSTRUCTION CORPORATION, A JOINT VENTURE",
+              "share": 0.07516754929745666
+            },
+            {
+              "name": "GREAT LAKES DREDGE & DOCK CO, LLC",
+              "share": 0.06212440524549423
+            },
+            {
+              "name": "381 CONSTRUCTORS",
+              "share": 0.04369597928444482
+            },
+            {
+              "name": "KOKOSING ALBERICI TRAYLOR, LLC",
+              "share": 0.04265928920601139
+            }
+          ]
+        },
+        {
+          "code": "541512",
+          "name": "Computer Systems Design Services",
+          "total": 33357972608.94,
+          "top1_vendor": "ACCENTURE FEDERAL SERVICES LLC",
+          "top1_share": 0.07602007466456101,
+          "top3_share": 0.20031680468702012,
+          "capture": "competitive",
+          "vendors": [
+            {
+              "name": "ACCENTURE FEDERAL SERVICES LLC",
+              "share": 0.07602007466456101
+            },
+            {
+              "name": "BOOZ ALLEN HAMILTON INC",
+              "share": 0.06656099984130764
+            },
+            {
+              "name": "GENERAL DYNAMICS INFORMATION TECHNOLOGY, INC.",
+              "share": 0.05773573018115144
+            },
+            {
+              "name": "SCIENCE APPLICATIONS INTERNATIONAL CORPORATION",
+              "share": 0.04912339351315484
+            },
+            {
+              "name": "LEIDOS, INC.",
+              "share": 0.04389953818828721
+            }
+          ]
+        },
+        {
+          "code": "541611",
+          "name": "Administrative Management and General Management Consulting Services",
+          "total": 14951625224.53,
+          "top1_vendor": "DELOITTE CONSULTING LLP",
+          "top1_share": 0.07579146201851257,
+          "top3_share": 0.1784396144656486,
+          "capture": "competitive",
+          "vendors": [
+            {
+              "name": "DELOITTE CONSULTING LLP",
+              "share": 0.07579146201851257
+            },
+            {
+              "name": "CHEMONICS INTERNATIONAL, INC.",
+              "share": 0.07516389345729652
+            },
+            {
+              "name": "BOOZ ALLEN HAMILTON INC",
+              "share": 0.02748425898983952
+            },
+            {
+              "name": "GUIDEHOUSE INC.",
+              "share": 0.024128646782031714
+            },
+            {
+              "name": "BCG FEDERAL CORP.",
+              "share": 0.016888223043855587
+            }
+          ]
+        },
+        {
+          "code": "336413",
+          "name": "Other Aircraft Parts and Auxiliary Equipment Manufacturing",
+          "total": 16846554510.87,
+          "top1_vendor": "RTX CORPORATION",
+          "top1_share": 0.07350202695459376,
+          "top3_share": 0.2066250564769185,
+          "capture": "competitive",
+          "vendors": [
+            {
+              "name": "RTX CORPORATION",
+              "share": 0.07350202695459376
+            },
+            {
+              "name": "L3HARRIS TECHNOLOGIES INTEGRATED SYSTEMS L.P.",
+              "share": 0.07051310770778217
+            },
+            {
+              "name": "THE BOEING COMPANY",
+              "share": 0.06260992181454256
+            },
+            {
+              "name": "SIKORSKY AIRCRAFT CORPORATION",
+              "share": 0.06103980352638264
+            },
+            {
+              "name": "LOCKHEED MARTIN CORPORATION",
+              "share": 0.06046607785542935
+            }
+          ]
+        },
+        {
+          "code": "236220",
+          "name": "Commercial and Institutional Building Construction",
+          "total": 30851176847.0,
+          "top1_vendor": "CLARK CONSTRUCTION GROUP LLC",
+          "top1_share": 0.05311134058729867,
+          "top3_share": 0.11773133745441525,
+          "capture": "competitive",
+          "vendors": [
+            {
+              "name": "CLARK CONSTRUCTION GROUP LLC",
+              "share": 0.05311134058729867
+            },
+            {
+              "name": "BL HARBERT INTERNATIONAL LLC",
+              "share": 0.03288221004666947
+            },
+            {
+              "name": "CADDELL CONSTRUCTION CO. (DE), LLC",
+              "share": 0.03173778682044712
+            },
+            {
+              "name": "BRASFIELD & GORRIE LLC",
+              "share": 0.01902361315390375
+            },
+            {
+              "name": "HARPER CONSTRUCTION COMPANY, INC.",
+              "share": 0.0165261090307347
+            }
+          ]
+        },
+        {
+          "code": "541511",
+          "name": "Custom Computer Programming Services",
+          "total": 10785104805.59,
+          "top1_vendor": "GENERAL DYNAMICS INFORMATION TECHNOLOGY, INC.",
+          "top1_share": 0.05120857789195929,
+          "top3_share": 0.12812901018762088,
+          "capture": "competitive",
+          "vendors": [
+            {
+              "name": "GENERAL DYNAMICS INFORMATION TECHNOLOGY, INC.",
+              "share": 0.05120857789195929
+            },
+            {
+              "name": "BOOZ ALLEN HAMILTON INC",
+              "share": 0.0487848704082405
+            },
+            {
+              "name": "INTERNATIONAL BUSINESS MACHINES CORPORATION",
+              "share": 0.028135561887421088
+            },
+            {
+              "name": "LOCKHEED MARTIN CORPORATION",
+              "share": 0.019878546328903443
+            },
+            {
+              "name": "ECS FEDERAL, LLC",
+              "share": 0.014117133181782824
+            }
+          ]
+        },
+        {
+          "code": "541519",
+          "name": "Other Computer Related Services",
+          "total": 25298728942.16,
+          "top1_vendor": "FCN, INC.",
+          "top1_share": 0.0389566203678948,
+          "top3_share": 0.10336000728923349,
+          "capture": "competitive",
+          "vendors": [
+            {
+              "name": "FCN, INC.",
+              "share": 0.0389566203678948
+            },
+            {
+              "name": "FOUR POINTS TECHNOLOGY, L.L.C.",
+              "share": 0.03410489727340165
+            },
+            {
+              "name": "THUNDERCAT TECHNOLOGY, LLC",
+              "share": 0.030298489647937046
+            },
+            {
+              "name": "MINBURN TECHNOLOGY GROUP, LLC",
+              "share": 0.027627913511702445
+            },
+            {
+              "name": "V3GATE, LLC",
+              "share": 0.02496280662612927
+            }
+          ]
+        }
+      ],
+      "dependence_outliers": [
+        {
+          "state": "DC",
+          "name": "District Of Columbia",
+          "contract_intensity": 0.38468574403557754,
+          "z": 4.145550498000672
+        },
+        {
+          "state": "VA",
+          "name": "Virginia",
+          "contract_intensity": 0.3445143911355946,
+          "z": 3.6137043835137193
+        },
+        {
+          "state": "NM",
+          "name": "New Mexico",
+          "contract_intensity": 0.24727749774953575,
+          "z": 2.326342614520883
+        },
+        {
+          "state": "MD",
+          "name": "Maryland",
+          "contract_intensity": 0.2114739166092001,
+          "z": 1.8523233410944715
+        }
+      ]
+    }
+  ]
+}

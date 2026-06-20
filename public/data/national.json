@@ -1,0 +1,111 @@
+{
+  "meta": {
+    "source": "USAspending.gov API (contract award types A/B/C/D, place of performance)",
+    "bls_source": "BLS QCEW (statewide all-industry annual totals)",
+    "fiscal_years": [
+      2020,
+      2021,
+      2022,
+      2023,
+      2024
+    ],
+    "framing_year": 2024,
+    "per_capita_note": "cumulative total $ over all fiscal years / latest population",
+    "pulled_at": "2026-06-15T16:52:28+00:00"
+  },
+  "results": [
+    {
+      "fiscal_years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "by_year": {
+        "2020": 625713312914.45,
+        "2021": 603785975516.09,
+        "2022": 643360672506.22,
+        "2023": 704252327383.0,
+        "2024": 699761722189.92
+      },
+      "yoy": {
+        "2021": -0.03504374438866699,
+        "2022": 0.06554424679424406,
+        "2023": 0.09464621864369761,
+        "2024": -0.00637641512633268
+      },
+      "total": 3276874010509.68,
+      "national_cagr": 0.028356498307979594,
+      "real_cagr": -0.019913161724664064,
+      "latest_yoy": -0.00637641512633268,
+      "n_active_states": 56,
+      "hhi": 563.2566757686569,
+      "top5_share": 0.4461107897941569,
+      "risers": [
+        {
+          "state": "UT",
+          "name": "Utah",
+          "cagr": 0.2871151428075307,
+          "total": 25337285422.420002
+        },
+        {
+          "state": "HI",
+          "name": "Hawaii",
+          "cagr": 0.2385841272466196,
+          "total": 20236547882.75
+        },
+        {
+          "state": "GU",
+          "name": "Guam",
+          "cagr": 0.19223393873268346,
+          "total": 9995615876.3
+        },
+        {
+          "state": "AK",
+          "name": "Alaska",
+          "cagr": 0.18076431646816515,
+          "total": 15274406664.69
+        },
+        {
+          "state": "SC",
+          "name": "South Carolina",
+          "cagr": 0.12938819311237437,
+          "total": 41130912457.94
+        }
+      ],
+      "decliners": [
+        {
+          "state": "DE",
+          "name": "Delaware",
+          "cagr": -0.18398223910759492,
+          "total": 1826252010.66
+        },
+        {
+          "state": "AZ",
+          "name": "Arizona",
+          "cagr": -0.10209295976878541,
+          "total": 97369367309.39001
+        },
+        {
+          "state": "GA",
+          "name": "Georgia",
+          "cagr": -0.07772426444770575,
+          "total": 55402864874.45
+        },
+        {
+          "state": "TX",
+          "name": "Texas",
+          "cagr": -0.07466730947353506,
+          "total": 344669110930.17993
+        },
+        {
+          "state": "NC",
+          "name": "North Carolina",
+          "cagr": -0.05343375805727113,
+          "total": 38389365391.619995
+        }
+      ]
+    }
+  ]
+}

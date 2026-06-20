@@ -1,0 +1,308 @@
+{
+  "meta": {
+    "source": "USAspending.gov API (contract award types A/B/C/D, place of performance)",
+    "bls_source": "BLS QCEW (statewide all-industry annual totals)",
+    "fiscal_years": [
+      2020,
+      2021,
+      2022,
+      2023,
+      2024
+    ],
+    "framing_year": 2024,
+    "per_capita_note": "cumulative total $ over all fiscal years / latest population",
+    "pulled_at": "2026-06-15T16:52:28+00:00"
+  },
+  "results": [
+    {
+      "profiles": [
+        {
+          "name": "GENERAL DYNAMICS INFORMATION TECHNOLOGY, INC.",
+          "it_amount": 3311859689.71,
+          "hq_state": "VA",
+          "hq_city": "FALLS CHURCH",
+          "parent": "GENERAL DYNAMICS CORP",
+          "consolidated": true,
+          "size": "large",
+          "foreign_owned": false,
+          "flags": [],
+          "market_breadth": 4
+        },
+        {
+          "name": "ACCENTURE FEDERAL SERVICES LLC",
+          "it_amount": 3004441835.2,
+          "hq_state": "VA",
+          "hq_city": "ARLINGTON",
+          "parent": "NOVETTA SOLUTIONS, LLC",
+          "consolidated": true,
+          "size": "large",
+          "foreign_owned": true,
+          "flags": [
+            "Foreign-owned"
+          ],
+          "market_breadth": 1
+        },
+        {
+          "name": "BOOZ ALLEN HAMILTON INC",
+          "it_amount": 2793464368.26,
+          "hq_state": "VA",
+          "hq_city": "MCLEAN",
+          "parent": "BOOZ ALLEN HAMILTON HOLDING CORPORATION",
+          "consolidated": true,
+          "size": "large",
+          "foreign_owned": false,
+          "flags": [],
+          "market_breadth": 3
+        },
+        {
+          "name": "LEIDOS, INC.",
+          "it_amount": 2570477962.9,
+          "hq_state": "VA",
+          "hq_city": "RESTON",
+          "parent": "LEIDOS HOLDINGS, INC.",
+          "consolidated": true,
+          "size": "large",
+          "foreign_owned": false,
+          "flags": [],
+          "market_breadth": 4
+        },
+        {
+          "name": "DELL MARKETING L.P.",
+          "it_amount": 1940862625.15,
+          "hq_state": "TX",
+          "hq_city": "ROUND ROCK",
+          "parent": "DELL TECHNOLOGIES INC.",
+          "consolidated": true,
+          "size": "large",
+          "foreign_owned": false,
+          "flags": [],
+          "market_breadth": 1
+        },
+        {
+          "name": "SCIENCE APPLICATIONS INTERNATIONAL CORPORATION",
+          "it_amount": 1885052061.76,
+          "hq_state": "VA",
+          "hq_city": "RESTON",
+          "parent": "SCIENCE APPLICATIONS INTERNATIONAL CORPORATION",
+          "consolidated": false,
+          "size": "large",
+          "foreign_owned": false,
+          "flags": [],
+          "market_breadth": 1
+        },
+        {
+          "name": "CARAHSOFT TECHNOLOGY CORP",
+          "it_amount": 1725511670.41,
+          "hq_state": "VA",
+          "hq_city": "RESTON",
+          "parent": "CARAHSOFT TECHNOLOGY CORP",
+          "consolidated": false,
+          "size": "large",
+          "foreign_owned": false,
+          "flags": [],
+          "market_breadth": 1
+        },
+        {
+          "name": "DELL FEDERAL SYSTEMS L.P",
+          "it_amount": 1419680641.81,
+          "hq_state": "TX",
+          "hq_city": "ROUND ROCK",
+          "parent": "DELL TECHNOLOGIES INC.",
+          "consolidated": true,
+          "size": "large",
+          "foreign_owned": false,
+          "flags": [],
+          "market_breadth": 3
+        },
+        {
+          "name": "CACI, INC. - FEDERAL",
+          "it_amount": 1366117266.53,
+          "hq_state": "VA",
+          "hq_city": "CHANTILLY",
+          "parent": "CACI INTERNATIONAL INC",
+          "consolidated": true,
+          "size": "large",
+          "foreign_owned": false,
+          "flags": [],
+          "market_breadth": 0
+        },
+        {
+          "name": "PERATON INC.",
+          "it_amount": 1346050844.2,
+          "hq_state": "VA",
+          "hq_city": "HERNDON",
+          "parent": "VERITAS CAPITAL FUND MANAGEMENT, L.L.C.",
+          "consolidated": true,
+          "size": "large",
+          "foreign_owned": false,
+          "flags": [],
+          "market_breadth": 1
+        },
+        {
+          "name": "DELOITTE CONSULTING LLP",
+          "it_amount": 1331216068.1,
+          "hq_state": "VA",
+          "hq_city": "ARLINGTON",
+          "parent": "DELOITTE LLP",
+          "consolidated": true,
+          "size": "large",
+          "foreign_owned": false,
+          "flags": [],
+          "market_breadth": 1
+        },
+        {
+          "name": "PERATON ENTERPRISE SOLUTIONS LLC",
+          "it_amount": 1124192014.18,
+          "hq_state": "VA",
+          "hq_city": "CHANTILLY",
+          "parent": "PERATON ENTERPRISE SOLUTIONS LLC",
+          "consolidated": false,
+          "size": "large",
+          "foreign_owned": false,
+          "flags": [],
+          "market_breadth": 0
+        },
+        {
+          "name": "CGI FEDERAL INC.",
+          "it_amount": 1045648676.39,
+          "hq_state": "VA",
+          "hq_city": "FAIRFAX",
+          "parent": "GROUPE CGI INC",
+          "consolidated": true,
+          "size": "large",
+          "foreign_owned": true,
+          "flags": [
+            "Foreign-owned"
+          ],
+          "market_breadth": 1
+        },
+        {
+          "name": "FCN, INC.",
+          "it_amount": 995157813.26,
+          "hq_state": "MD",
+          "hq_city": "ROCKVILLE",
+          "parent": "FCN, INC.",
+          "consolidated": false,
+          "size": "small",
+          "foreign_owned": false,
+          "flags": [
+            "Small business",
+            "Woman-owned",
+            "WOSB"
+          ],
+          "market_breadth": 1
+        },
+        {
+          "name": "INTERNATIONAL BUSINESS MACHINES CORPORATION",
+          "it_amount": 937458390.78,
+          "hq_state": "MD",
+          "hq_city": "BETHESDA",
+          "parent": "INTERNATIONAL BUSINESS MACHINES CORPORATION",
+          "consolidated": false,
+          "size": "large",
+          "foreign_owned": false,
+          "flags": [],
+          "market_breadth": 2
+        },
+        {
+          "name": "MINBURN TECHNOLOGY GROUP, LLC",
+          "it_amount": 923582497.98,
+          "hq_state": "VA",
+          "hq_city": "GREAT FALLS",
+          "parent": "MINBURN TECHNOLOGY GROUP, LLC",
+          "consolidated": false,
+          "size": "small",
+          "foreign_owned": false,
+          "flags": [
+            "SDVOSB",
+            "Small business",
+            "Veteran-owned"
+          ],
+          "market_breadth": 2
+        },
+        {
+          "name": "FOUR POINTS TECHNOLOGY, L.L.C.",
+          "it_amount": 901835534.83,
+          "hq_state": "VA",
+          "hq_city": "HERNDON",
+          "parent": "FOUR POINTS TECHNOLOGY, L.L.C.",
+          "consolidated": false,
+          "size": "small",
+          "foreign_owned": false,
+          "flags": [
+            "SDVOSB",
+            "Small business",
+            "Veteran-owned"
+          ],
+          "market_breadth": 2
+        },
+        {
+          "name": "ORACLE HEALTH GOVERNMENT SERVICES, INC.",
+          "it_amount": 890759347.8,
+          "hq_state": "MO",
+          "hq_city": "KANSAS CITY",
+          "parent": "ORACLE HEALTH GOVERNMENT SERVICES, INC.",
+          "consolidated": false,
+          "size": "large",
+          "foreign_owned": false,
+          "flags": [],
+          "market_breadth": 0
+        },
+        {
+          "name": "BOOZ ALLEN HAMILTON INC",
+          "it_amount": 826716158.22,
+          "hq_state": "NJ",
+          "hq_city": "EATONTOWN",
+          "parent": "BOOZ ALLEN HAMILTON HOLDING CORPORATION",
+          "consolidated": true,
+          "size": "large",
+          "foreign_owned": false,
+          "flags": [],
+          "market_breadth": 0
+        },
+        {
+          "name": "THUNDERCAT TECHNOLOGY, LLC",
+          "it_amount": 795738772.34,
+          "hq_state": "VA",
+          "hq_city": "RESTON",
+          "parent": "THUNDERCAT TECHNOLOGY, LLC",
+          "consolidated": false,
+          "size": "small",
+          "foreign_owned": false,
+          "flags": [
+            "SDVOSB",
+            "Small business",
+            "Veteran-owned"
+          ],
+          "market_breadth": 2
+        }
+      ],
+      "commonalities": {
+        "n": 20,
+        "va_share": 0.7,
+        "dc_metro_share": 0.8,
+        "large_share": 0.8,
+        "foreign_owned": 2,
+        "consolidated_share": 0.55,
+        "avg_breadth": 1.5,
+        "total_markets": 11,
+        "hq_state_dist": {
+          "VA": 14,
+          "TX": 2,
+          "MD": 2,
+          "MO": 1,
+          "NJ": 1
+        },
+        "flag_dist": {
+          "Small business": 4,
+          "SDVOSB": 3,
+          "Veteran-owned": 3,
+          "Foreign-owned": 2,
+          "Woman-owned": 1,
+          "WOSB": 1
+        },
+        "archetype": "a large business headquartered in the DC metro (most in Northern Virginia), usually a subsidiary of a larger corporate parent, and - despite the giants - specialized: active in just 2 of the 11 IT markets"
+      }
+    }
+  ]
+}

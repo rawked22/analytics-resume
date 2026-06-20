@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "source": "USAspending.gov API (contract award types A/B/C/D, place of performance)",
+    "bls_source": "BLS QCEW (statewide all-industry annual totals)",
+    "fiscal_years": [
+      2020,
+      2021,
+      2022,
+      2023,
+      2024
+    ],
+    "framing_year": 2024,
+    "per_capita_note": "cumulative total $ over all fiscal years / latest population",
+    "pulled_at": "2026-06-15T16:52:28+00:00"
+  },
+  "results": [
+    {
+      "id": "captured-market",
+      "kind": "warning",
+      "title": "Some federal markets are effectively monopolized",
+      "body": "1 federal markets are effectively monopolized (one vendor >50%). In Pharmaceutical Preparation Manufacturing, Mckesson Corporation alone holds 89% of all federal dollars - a near-captive market. Concentration like this signals where competition is thin and incumbents entrenched."
+    },
+    {
+      "id": "real-decline",
+      "kind": "warning",
+      "title": "Flat in nominal terms, shrinking in real terms",
+      "body": "Contract dollars grew +2.8%/yr, but after inflation that is -2.0%/yr. The federal contract pool is contracting in real terms - growth has to come from taking share, not a rising tide."
+    },
+    {
+      "id": "dc-cluster",
+      "kind": "info",
+      "title": "A quarter of all dollars cluster in the DC metro",
+      "body": "Virginia, Maryland and DC together capture 25% of national contract spending (Virginia is #1). Much of this reflects where service contractors are headquartered, not where work physically happens."
+    },
+    {
+      "id": "wage-intensity",
+      "kind": "info",
+      "title": "In the most exposed states, contracts rival the wage base",
+      "body": "In District Of Columbia, FY2024 federal contract obligations equal 38% of all wages paid in the state - a marker of deep economic dependence on federal spending (and exposure to cuts)."
+    },
+    {
+      "id": "pacific-pivot",
+      "kind": "opportunity",
+      "title": "Growth is migrating to the Pacific",
+      "body": "Among the fastest-growing states: Hawaii (+24%), Guam (+19%), Alaska (+18%) - far above the +2.8% national rate. The Indo-Pacific defense posture is showing up in the money ahead of the headlines."
+    },
+    {
+      "id": "concentration",
+      "kind": "info",
+      "title": "Concentrated by geography, not by a single winner",
+      "body": "The top 5 states hold 45% of dollars, yet the concentration index (HHI 563) is low. The 'concentration' is one regional cluster, leaving a long tail of competable markets."
+    }
+  ]
+}

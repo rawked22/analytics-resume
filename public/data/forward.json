@@ -1,0 +1,215 @@
+{
+  "meta": {
+    "source": "USAspending.gov API (contract award types A/B/C/D, place of performance)",
+    "bls_source": "BLS QCEW (statewide all-industry annual totals)",
+    "fiscal_years": [
+      2020,
+      2021,
+      2022,
+      2023,
+      2024
+    ],
+    "framing_year": 2024,
+    "per_capita_note": "cumulative total $ over all fiscal years / latest population",
+    "pulled_at": "2026-06-15T16:52:28+00:00"
+  },
+  "results": [
+    {
+      "forecast": {
+        "history": {
+          "2020": 68985948347.17,
+          "2021": 72832359763.94,
+          "2022": 78745548584.81,
+          "2023": 84431626494.51,
+          "2024": 88727399546.29
+        },
+        "forecast": [
+          {
+            "year": 2025,
+            "forecast": 94069227285.987,
+            "lower": 91097952938.19531,
+            "upper": 97040501633.77869
+          },
+          {
+            "year": 2026,
+            "forecast": 99177444198.868,
+            "lower": 95746512109.80048,
+            "upper": 102608376287.93552
+          }
+        ],
+        "n": 5,
+        "method": "OLS trend extrapolation, 95% prediction interval (n=5 annual points)"
+      },
+      "benchmarks": [
+        {
+          "key": "commercial_it",
+          "label": "Commercial IT services (global)",
+          "cagr": 0.08,
+          "source": "Gartner IT-services spend, approx. 2020-2024",
+          "kind": "external"
+        },
+        {
+          "key": "us_gdp",
+          "label": "U.S. nominal GDP",
+          "cagr": 0.079,
+          "source": "BEA nominal GDP, FY2020-2024 (2020 COVID-depressed base)",
+          "kind": "external"
+        },
+        {
+          "key": "federal_it",
+          "label": "Federal IT (this analysis)",
+          "cagr": 0.06493788823294322,
+          "source": "USAspending, FY2020-2024",
+          "kind": "internal"
+        },
+        {
+          "key": "all_federal",
+          "label": "All federal contracts",
+          "cagr": 0.028356498307979594,
+          "source": "USAspending, FY2020-2024",
+          "kind": "internal"
+        }
+      ],
+      "recompete": [
+        {
+          "award_id": "36C10B18N0003",
+          "recipient": "ORACLE HEALTH GOVERNMENT SERVICES, INC.",
+          "amount": 1496628663.21,
+          "agency": "Department of Veterans Affairs",
+          "naics": "COMPUTER SYSTEMS DESIGN SERVICES",
+          "end_date": "2027-05-16",
+          "incumbent_entrenchment": 0.07602007466456101
+        },
+        {
+          "award_id": "80GSFC19C0063",
+          "recipient": "PERATON INC.",
+          "amount": 1494268125.69,
+          "agency": "National Aeronautics and Space Administration",
+          "naics": "ALL OTHER TELECOMMUNICATIONS",
+          "end_date": "2027-09-30",
+          "incumbent_entrenchment": 0.2703972335239445
+        },
+        {
+          "award_id": "36C10B21N10070021",
+          "recipient": "BOOZ ALLEN HAMILTON INC",
+          "amount": 1365285599.63,
+          "agency": "Department of Veterans Affairs",
+          "naics": "COMPUTER SYSTEMS DESIGN SERVICES",
+          "end_date": "2026-06-28",
+          "incumbent_entrenchment": 0.07602007466456101
+        },
+        {
+          "award_id": "47QFCA21F0001",
+          "recipient": "SCIENCE APPLICATIONS INTERNATIONAL CORPORATION",
+          "amount": 1194987416.89,
+          "agency": "General Services Administration",
+          "naics": "COMPUTER SYSTEMS DESIGN SERVICES",
+          "end_date": "2026-06-27",
+          "incumbent_entrenchment": 0.07602007466456101
+        },
+        {
+          "award_id": "36C10B22N0051EHRM",
+          "recipient": "ORACLE HEALTH GOVERNMENT SERVICES, INC.",
+          "amount": 1148716940.35,
+          "agency": "Department of Veterans Affairs",
+          "naics": "COMPUTER SYSTEMS DESIGN SERVICES",
+          "end_date": "2027-04-15",
+          "incumbent_entrenchment": 0.07602007466456101
+        },
+        {
+          "award_id": "28321322FDS030130",
+          "recipient": "LEIDOS, INC.",
+          "amount": 1063049268.31,
+          "agency": "Social Security Administration",
+          "naics": "OTHER COMPUTER RELATED SERVICES",
+          "end_date": "2026-12-31",
+          "incumbent_entrenchment": 0.0389566203679102
+        },
+        {
+          "award_id": "36C10B25F0093",
+          "recipient": "DELL FEDERAL SYSTEMS L.P",
+          "amount": 1030547968.28,
+          "agency": "Department of Veterans Affairs",
+          "naics": "SOFTWARE PUBLISHERS",
+          "end_date": "2027-03-31",
+          "incumbent_entrenchment": null
+        },
+        {
+          "award_id": "47QFCA19F0006",
+          "recipient": "CACI, INC. - FEDERAL",
+          "amount": 938587522.01,
+          "agency": "General Services Administration",
+          "naics": "COMPUTER SYSTEMS DESIGN SERVICES",
+          "end_date": "2026-11-19",
+          "incumbent_entrenchment": 0.07602007466456101
+        },
+        {
+          "award_id": "91003119F0003",
+          "recipient": "ACCENTURE FEDERAL SERVICES LLC",
+          "amount": 933936979.41,
+          "agency": "Department of Education",
+          "naics": "COMPUTER SYSTEMS DESIGN SERVICES",
+          "end_date": "2027-02-19",
+          "incumbent_entrenchment": 0.07602007466456101
+        },
+        {
+          "award_id": "36C10B22N10070023",
+          "recipient": "BOOZ ALLEN HAMILTON INC",
+          "amount": 859686306.3,
+          "agency": "Department of Veterans Affairs",
+          "naics": "COMPUTER SYSTEMS DESIGN SERVICES",
+          "end_date": "2027-01-15",
+          "incumbent_entrenchment": 0.07602007466456101
+        },
+        {
+          "award_id": "47QFCA24F0002",
+          "recipient": "PERATON INC.",
+          "amount": 798269912.0,
+          "agency": "General Services Administration",
+          "naics": "COMPUTER SYSTEMS DESIGN SERVICES",
+          "end_date": "2027-05-16",
+          "incumbent_entrenchment": 0.07602007466456101
+        },
+        {
+          "award_id": "75FCMC21F0002",
+          "recipient": "ACCENTURE FEDERAL SERVICES LLC",
+          "amount": 796233862.71,
+          "agency": "Department of Health and Human Services",
+          "naics": "COMPUTER SYSTEMS DESIGN SERVICES",
+          "end_date": "2027-01-10",
+          "incumbent_entrenchment": 0.07602007466456101
+        },
+        {
+          "award_id": "75FCMC23F0010",
+          "recipient": "SERCO INC",
+          "amount": 786064459.89,
+          "agency": "Department of Health and Human Services",
+          "naics": "COMPUTER SYSTEMS DESIGN SERVICES",
+          "end_date": "2027-06-30",
+          "incumbent_entrenchment": 0.07602007466456101
+        },
+        {
+          "award_id": "36C10B18F0278",
+          "recipient": "CGI FEDERAL INC.",
+          "amount": 783318157.08,
+          "agency": "Department of Veterans Affairs",
+          "naics": "COMPUTER SYSTEMS DESIGN SERVICES",
+          "end_date": "2026-07-01",
+          "incumbent_entrenchment": 0.07602007466456101
+        },
+        {
+          "award_id": "47QFRA24F0005",
+          "recipient": "CACI, INC. - FEDERAL",
+          "amount": 762593641.07,
+          "agency": "General Services Administration",
+          "naics": "COMPUTER SYSTEMS DESIGN SERVICES",
+          "end_date": "2027-04-30",
+          "incumbent_entrenchment": 0.07602007466456101
+        }
+      ],
+      "recompete_total": 15452174822.83,
+      "as_of": "2026-06-15",
+      "window_months": 24
+    }
+  ]
+}

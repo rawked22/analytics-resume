@@ -1,0 +1,90 @@
+{
+  "meta": {
+    "source": "USAspending.gov API (contract award types A/B/C/D, place of performance)",
+    "bls_source": "BLS QCEW (statewide all-industry annual totals)",
+    "fiscal_years": [
+      2020,
+      2021,
+      2022,
+      2023,
+      2024
+    ],
+    "framing_year": 2024,
+    "per_capita_note": "cumulative total $ over all fiscal years / latest population",
+    "pulled_at": "2026-06-15T16:52:28+00:00"
+  },
+  "results": [
+    {
+      "baseline": 88727399546.29,
+      "ownership": [
+        {
+          "key": "small_business",
+          "label": "Small business",
+          "amount": 38363425146.81,
+          "share": 0.43237405066509815
+        },
+        {
+          "key": "minority_owned",
+          "label": "Minority-owned",
+          "amount": 21491811875.260002,
+          "share": 0.24222294336539757
+        },
+        {
+          "key": "veteran_owned",
+          "label": "Veteran-owned",
+          "amount": 12569249742.740002,
+          "share": 0.1416614237204427
+        },
+        {
+          "key": "sdvosb",
+          "label": "Service-disabled veteran-owned",
+          "amount": 11747393774.15,
+          "share": 0.13239871600227915
+        },
+        {
+          "key": "woman_owned",
+          "label": "Woman-owned",
+          "amount": 9385721276.29,
+          "share": 0.10578154351738184
+        }
+      ],
+      "set_asides": [
+        {
+          "key": "small_business",
+          "label": "Small Business set-aside",
+          "amount": 8359827561.15,
+          "share": 0.09421923333601806
+        },
+        {
+          "key": "8a",
+          "label": "8(a) program",
+          "amount": 4510635797.9,
+          "share": 0.050837011125822014
+        },
+        {
+          "key": "sdvosb",
+          "label": "SDVOSB set-aside",
+          "amount": 3062097296.1,
+          "share": 0.03451129314910748
+        },
+        {
+          "key": "wosb",
+          "label": "WOSB set-aside",
+          "amount": 450772519.75,
+          "share": 0.005080420727475816
+        },
+        {
+          "key": "hubzone",
+          "label": "HUBZone set-aside",
+          "amount": 416757051.2,
+          "share": 0.0046970502159546955
+        }
+      ],
+      "total_set_aside": 16800090226.099998,
+      "set_aside_share": 0.18934500855437805,
+      "full_and_open_share": 0.8106549914456219,
+      "small_business_ownership_share": 0.43237405066509815,
+      "small_business_setaside_share": 0.09421923333601806
+    }
+  ]
+}

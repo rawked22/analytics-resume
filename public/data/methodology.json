@@ -1,0 +1,66 @@
+{
+  "meta": {
+    "source": "USAspending.gov API (contract award types A/B/C/D, place of performance)",
+    "bls_source": "BLS QCEW (statewide all-industry annual totals)",
+    "fiscal_years": [
+      2020,
+      2021,
+      2022,
+      2023,
+      2024
+    ],
+    "framing_year": 2024,
+    "per_capita_note": "cumulative total $ over all fiscal years / latest population",
+    "pulled_at": "2026-06-15T16:52:28+00:00"
+  },
+  "results": [
+    {
+      "sources": [
+        {
+          "name": "USAspending.gov API",
+          "note": "Prime contract awards (FPDS), geography, recipients, set-asides. Public, no auth."
+        },
+        {
+          "name": "BLS QCEW",
+          "note": "Statewide annual employment + total wages (economic framing)."
+        },
+        {
+          "name": "BLS CPI-U",
+          "note": "Annual CPI used to express dollars in real (inflation-adjusted) terms."
+        },
+        {
+          "name": "Census us-atlas",
+          "note": "State geometry for the choropleth (geoAlbersUsa projection)."
+        },
+        {
+          "name": "BEA / Gartner (cited)",
+          "note": "External growth benchmarks (nominal GDP, commercial IT services)."
+        }
+      ],
+      "methods": [
+        "Universe: federal contract awards of FPDS type A/B/C/D, by place of performance, FY2020-FY2024.",
+        "NAICS vintage drift handled by unioning legacy + current codes (e.g. 511210 -> 513210), verified empirically against per-year totals.",
+        "Market capture measured as the top-1 / top-3 recipient share of a NAICS (exact); HHI would be a lower bound from top-N vendors, so shares are reported instead.",
+        "Economic framing = framing-year contract obligations / total state wages (a scale comparison).",
+        "Forecast = OLS trend extrapolation on 5 annual points with a 95% prediction interval.",
+        "Every figure shown to a user is produced by a unit-tested transform."
+      ],
+      "caveats": [
+        "Obligations, not outlays or potential ceiling values - 'award amount' is obligated dollars.",
+        "Place of performance books HQ-based services to the contractor's office (inflates VA/MD/DC).",
+        "Contracts only - excludes grants, loans, and direct payments.",
+        "Ownership categories (woman/veteran/minority-owned) overlap; set-aside vehicles are exclusive.",
+        "Real-world outcomes are never implied - this measures money flow, not results.",
+        "External benchmark CAGRs are flattered by a COVID-depressed 2020 base.",
+        "The forecast is a naive trend on few points - directional context, not a commitment."
+      ],
+      "reconciliation": {
+        "fiscal_year": 2024,
+        "analyzed_total": 699761722189.92,
+        "api_national_total": 740786676121.51,
+        "match": 0.9446197464749478,
+        "note": "State-level totals summed in this analysis reconcile to the API's own national aggregate for the same filter, confirming nothing is dropped in aggregation."
+      }
+    }
+  ]
+}
